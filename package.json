@@ -1,5 +1,5 @@
 {
-  "name": "timemanager",
+  "name": "time_manager_mc",
   "version": "1.0.0",
   "description": "Utilidad para la administración del tiempo",
   "main": "src/index.js",
