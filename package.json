@@ -1,0 +1,16 @@
+{
+  "name": "timemanager",
+  "version": "1.0.0",
+  "description": "Utilidad para la administración del tiempo",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "time",
+    "manager",
+    "nodejs"
+  ],
+  "author": "MaicolCode <paucarjhon07@outlook.com>",
+  "license": "MIT"
+}
